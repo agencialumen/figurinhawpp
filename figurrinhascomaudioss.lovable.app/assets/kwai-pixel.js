@@ -1,5 +1,5 @@
 (() => {
-  const pixelId = "330611363707322";
+  const pixelId = "329521745270315";
   const consentKey = "cookie_consent_advertising";
   const consentLifetime = 365 * 24 * 60 * 60 * 1000;
   const eventName = document.currentScript?.dataset.event;
