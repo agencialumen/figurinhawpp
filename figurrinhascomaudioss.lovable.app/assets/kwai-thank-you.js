@@ -6,12 +6,6 @@
     "AT,BE,BG,HR,CY,CZ,DK,EE,FI,FR,DE,GR,HU,IE,IT,LV,LT,LU,MT,NL,PL,PT,RO,SK,SI,ES,SE,IS,LI,NO,GB,CH,RE,GP,MQ,GF,YT,MF,AX,CA-QC".split(","),
   );
 
-  const shareLink = document.querySelector("[data-share-link]");
-  if (shareLink) {
-    const message = `Acabei de garantir minhas figurinhas com áudio para o WhatsApp. Vem conhecer: ${location.origin}/`;
-    shareLink.href = `https://wa.me/?text=${encodeURIComponent(message)}`;
-  }
-
   function savedAdvertisingChoice() {
     if (navigator.globalPrivacyControl === true) return "denied";
 
